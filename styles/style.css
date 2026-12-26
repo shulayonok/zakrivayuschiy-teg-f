@@ -75,6 +75,7 @@
   @supports (text-stroke: 1px var(--stroke-color)) {
     text-stroke: 1px var(--stroke-color);
   } 
+  
 }
 
 .image {
@@ -157,11 +158,11 @@
 
 .button::before {
   content: "";
+  background-color: var(--accent-color);
   position: absolute;
-  inset: 0;                         
-  background-color: var(--accent-color);                               
-  transform: scaleX(0);              
-  transform-origin: left;    
+  inset: 0;
+  transform: scaleX(0);
+  transform-origin: left;
   transition: transform 0.5s ease-in-out;
 }
 
