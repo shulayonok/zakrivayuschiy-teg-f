@@ -70,9 +70,10 @@
   opacity: 0.5;
   z-index: 1;
   letter-spacing: -0.1em;
-  -webkit-text-stroke: 1px var(--stroke-color);
+  text-shadow: 0 0 1px var(--stroke-color);
   
-  @supports (text-stroke: 1px var(--stroke-color)) {
+  @supports (-webkit-text-stroke: 1px var(--stroke-color)) or (text-stroke: 1px var(--stroke-color)) {
+    -webkit-text-stroke: 1px var(--stroke-color);
     text-stroke: 1px var(--stroke-color);
   }
 }
