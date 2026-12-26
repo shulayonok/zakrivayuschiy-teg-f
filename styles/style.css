@@ -71,10 +71,10 @@
   z-index: 1;
   letter-spacing: -0.1em;
   -webkit-text-stroke: 1px var(--stroke-color);
-
+  
   @supports (text-stroke: 1px var(--stroke-color)) {
     text-stroke: 1px var(--stroke-color);
-  } 
+  }
 }
 
 .image {
