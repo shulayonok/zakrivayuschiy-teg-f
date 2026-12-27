@@ -131,6 +131,7 @@
 
 .article-buttons {
   display: flex;
+  gap: 7px;
   justify-content: flex-end;
   max-block-size: 38px;
 }
@@ -153,6 +154,9 @@
 
 .button:focus {
   outline: none;
+}
+
+.button:focus-visible {
   box-shadow: 2px 2px 0px 0px var(--accent-color);
 }
 
@@ -175,10 +179,23 @@
 }
 
 .card__icon-button {
+  box-sizing: border-box;
   cursor: pointer;
+  padding: 0;
+  max-inline-size: 38px;
   background-color: transparent;
   border: 2px solid transparent;
   transition: border-color 0.3s ease;
+}
+
+/*
+  я не знаю, как сделать рамку квадратной по-другому :)
+  без отрицательного отступа в ширину кнопка - 43px
+  если убрать border и сделать outline, то проблема решится
+  но свойство transition задаётся именно для border
+*/
+.like-icon {
+  margin-inline-start: -2.2px;
 }
 
 .card__icon-button:focus {
@@ -189,14 +206,10 @@
   border-color: var(--accent-color);
 }
 
-.footer {
-  display: flex;
-  justify-content: center;
-}
-
 .save-button {
   display: flex;
   gap: 8px;
+  margin: 0 auto;
   padding: 15px 18px;
   align-items: center;
   margin-block-end: 100px;
